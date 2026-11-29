@@ -26,6 +26,22 @@
   ],
   "tg_news": [
     {
+      "id": "844",
+      "date": "29.11.2026",
+      "short_text": "всем привет 👋  и до первого декабря",
+      "full_text": "всем привет 👋  и до первого декабря",
+      "image": "",
+      "link": "https://t.me/LirlkzManga/844"
+    },
+    {
+      "id": "843",
+      "date": "29.11.2026",
+      "short_text": "всем привет 👋  и до первого декабря",
+      "full_text": "всем привет 👋  и до первого декабря",
+      "image": "media_cache/tg_843.jpg",
+      "link": "https://t.me/LirlkzManga/843"
+    },
+    {
       "id": "841",
       "date": "22.11.2026",
       "short_text": "Неплохая Броня в игре 👍",
@@ -82,9 +98,9 @@
   ],
   "ambient_state": {
     "season": "autumn",
-    "is_night": true,
+    "is_night": false,
     "weather": "clear",
     "weather_code": 0,
-    "updated_at": "2026-11-29T03:53:32+03:00"
+    "updated_at": "2026-11-29T15:44:46+03:00"
   }
 }
