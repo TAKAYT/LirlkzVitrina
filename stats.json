@@ -24,24 +24,7 @@
       "description": "Хочу набрать первых 100 платных подписок к 2028 году"
     }
   ],
-  "tg_news": [
-    {
-      "id": "844",
-      "date": "29.11.2026",
-      "short_text": "всем привет 👋  и до первого декабря",
-      "full_text": "всем привет 👋  и до первого декабря",
-      "image": "",
-      "link": "https://t.me/LirlkzManga/844"
-    },
-    {
-      "id": "843",
-      "date": "29.11.2026",
-      "short_text": "всем привет 👋  и до первого декабря",
-      "full_text": "всем привет 👋  и до первого декабря",
-      "image": "media_cache/tg_843.jpg",
-      "link": "https://t.me/LirlkzManga/843"
-    }
-  ],
+  "tg_news": [],
   "yt_videos": [
     {
       "id": "bRTqg8lWKxg",
@@ -82,9 +65,9 @@
   ],
   "ambient_state": {
     "season": "winter",
-    "is_night": false,
+    "is_night": true,
     "weather": "clear",
     "weather_code": 0,
-    "updated_at": "2026-12-06T19:40:45+03:00"
+    "updated_at": "2026-12-07T04:32:59+03:00"
   }
 }
