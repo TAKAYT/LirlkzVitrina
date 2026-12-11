@@ -26,6 +26,14 @@
   ],
   "tg_news": [
     {
+      "id": "849",
+      "date": "10.12.2026",
+      "short_text": "Фото-публикация в Telegram-канале Lirlkz",
+      "full_text": "Фото-публикация в Telegram-канале Lirlkz",
+      "image": "media_cache/tg_849.jpg",
+      "link": "https://t.me/LirlkzManga/849"
+    },
+    {
       "id": "847",
       "date": "09.12.2026",
       "short_text": "Скорее всего будет переделываться но не точно",
@@ -77,6 +85,6 @@
     "is_night": false,
     "weather": "clear",
     "weather_code": 0,
-    "updated_at": "2026-12-10T14:50:36+03:00"
+    "updated_at": "2026-12-11T07:56:05+03:00"
   }
 }
