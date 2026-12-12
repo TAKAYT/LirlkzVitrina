@@ -1,6 +1,6 @@
 {
   "month": "2026_12",
-  "updated_at": "2026-12-11T04:56:09Z",
+  "updated_at": "2026-12-12T00:56:37Z",
   "namespace": "lirlkz_vitrina_2026_12",
   "total_votes_cast": 0,
   "total_monthly_searches": 0,
@@ -175,16 +175,6 @@
       "tier_level": 1,
       "updated_at": "10/11/2026"
     },
-    "1b384a69-85fa-4c6c-bead-85eeb0f2a9ce": {
-      "title": "Взгляд на мир боевых искусств",
-      "metric_tag": "vzglyad_na_mir_boevyh_iskusstv",
-      "month": "2026_12",
-      "votes": 0,
-      "monthly_searches": 0,
-      "rank": 0,
-      "tier_level": 1,
-      "updated_at": "23/11/2026"
-    },
     "2f233805-57c2-4b44-a335-42f989b896ef": {
       "title": "Эволюция в бога: пожирая души",
       "metric_tag": "evolyuciya_v_boga_pozhiraya_dushi",
@@ -194,6 +184,16 @@
       "rank": 0,
       "tier_level": 1,
       "updated_at": "04/08/2026"
+    },
+    "1b384a69-85fa-4c6c-bead-85eeb0f2a9ce": {
+      "title": "Взгляд на мир боевых искусств",
+      "metric_tag": "vzglyad_na_mir_boevyh_iskusstv",
+      "month": "2026_12",
+      "votes": 0,
+      "monthly_searches": 0,
+      "rank": 0,
+      "tier_level": 1,
+      "updated_at": "23/11/2026"
     },
     "2be10f9f-3471-47d2-8c5f-c7200e6aa852": {
       "title": "Вор читер в мире судного дня",
@@ -205,16 +205,6 @@
       "tier_level": 1,
       "updated_at": "18/07/2026"
     },
-    "b785885f-111a-42e1-acf3-69178da98dee": {
-      "title": "Я регрессировал в 99-й раз",
-      "metric_tag": "ya_regressiroval_v_99_j_raz",
-      "month": "2026_12",
-      "votes": 0,
-      "monthly_searches": 0,
-      "rank": 0,
-      "tier_level": 1,
-      "updated_at": "17/11/2026"
-    },
     "ffc2eeb7-bcca-4262-91f4-be7319215c5c": {
       "title": "Поднятие уровня в одиночку",
       "metric_tag": "podnyatie_urovnya_v_odinochku",
@@ -224,6 +214,16 @@
       "rank": 0,
       "tier_level": 1,
       "updated_at": "19/07/2026"
+    },
+    "b785885f-111a-42e1-acf3-69178da98dee": {
+      "title": "Я регрессировал в 99-й раз",
+      "metric_tag": "ya_regressiroval_v_99_j_raz",
+      "month": "2026_12",
+      "votes": 0,
+      "monthly_searches": 0,
+      "rank": 0,
+      "tier_level": 1,
+      "updated_at": "17/11/2026"
     },
     "1d6ab3f8-f6c7-42a0-b63c-92828c58611d": {
       "title": "Сильнейшая система судьбы",
@@ -235,16 +235,6 @@
       "tier_level": 1,
       "updated_at": "02/11/2026"
     },
-    "b5b822c4-ca0d-4603-88c3-4b9c9da792de": {
-      "title": "Супер бог зоомагазина",
-      "metric_tag": "super_bog_zoomagazina",
-      "month": "2026_12",
-      "votes": 0,
-      "monthly_searches": 0,
-      "rank": 0,
-      "tier_level": 1,
-      "updated_at": "20/11/2026"
-    },
     "a8029d3b-ffa8-4a74-a76c-ba4401a732c8": {
       "title": "Реинкарнация стримера",
       "metric_tag": "reinkarnaciya_strimera",
@@ -254,6 +244,16 @@
       "rank": 0,
       "tier_level": 1,
       "updated_at": "24/07/2026"
+    },
+    "b5b822c4-ca0d-4603-88c3-4b9c9da792de": {
+      "title": "Супер бог зоомагазина",
+      "metric_tag": "super_bog_zoomagazina",
+      "month": "2026_12",
+      "votes": 0,
+      "monthly_searches": 0,
+      "rank": 0,
+      "tier_level": 1,
+      "updated_at": "20/11/2026"
     },
     "6a7a4071-f118-4a7e-b7a7-9c36b2d2e841": {
       "title": "Псих убийца свиней",
@@ -595,7 +595,7 @@
       }
     },
     "2026_12": {
-      "updated_at": "2026-12-11T04:56:09Z",
+      "updated_at": "2026-12-12T00:56:37Z",
       "total_votes_cast": 0,
       "total_monthly_searches": 0,
       "items": {
@@ -769,16 +769,6 @@
           "tier_level": 1,
           "updated_at": "10/11/2026"
         },
-        "1b384a69-85fa-4c6c-bead-85eeb0f2a9ce": {
-          "title": "Взгляд на мир боевых искусств",
-          "metric_tag": "vzglyad_na_mir_boevyh_iskusstv",
-          "month": "2026_12",
-          "votes": 0,
-          "monthly_searches": 0,
-          "rank": 0,
-          "tier_level": 1,
-          "updated_at": "23/11/2026"
-        },
         "2f233805-57c2-4b44-a335-42f989b896ef": {
           "title": "Эволюция в бога: пожирая души",
           "metric_tag": "evolyuciya_v_boga_pozhiraya_dushi",
@@ -788,6 +778,16 @@
           "rank": 0,
           "tier_level": 1,
           "updated_at": "04/08/2026"
+        },
+        "1b384a69-85fa-4c6c-bead-85eeb0f2a9ce": {
+          "title": "Взгляд на мир боевых искусств",
+          "metric_tag": "vzglyad_na_mir_boevyh_iskusstv",
+          "month": "2026_12",
+          "votes": 0,
+          "monthly_searches": 0,
+          "rank": 0,
+          "tier_level": 1,
+          "updated_at": "23/11/2026"
         },
         "2be10f9f-3471-47d2-8c5f-c7200e6aa852": {
           "title": "Вор читер в мире судного дня",
@@ -799,16 +799,6 @@
           "tier_level": 1,
           "updated_at": "18/07/2026"
         },
-        "b785885f-111a-42e1-acf3-69178da98dee": {
-          "title": "Я регрессировал в 99-й раз",
-          "metric_tag": "ya_regressiroval_v_99_j_raz",
-          "month": "2026_12",
-          "votes": 0,
-          "monthly_searches": 0,
-          "rank": 0,
-          "tier_level": 1,
-          "updated_at": "17/11/2026"
-        },
         "ffc2eeb7-bcca-4262-91f4-be7319215c5c": {
           "title": "Поднятие уровня в одиночку",
           "metric_tag": "podnyatie_urovnya_v_odinochku",
@@ -818,6 +808,16 @@
           "rank": 0,
           "tier_level": 1,
           "updated_at": "19/07/2026"
+        },
+        "b785885f-111a-42e1-acf3-69178da98dee": {
+          "title": "Я регрессировал в 99-й раз",
+          "metric_tag": "ya_regressiroval_v_99_j_raz",
+          "month": "2026_12",
+          "votes": 0,
+          "monthly_searches": 0,
+          "rank": 0,
+          "tier_level": 1,
+          "updated_at": "17/11/2026"
         },
         "1d6ab3f8-f6c7-42a0-b63c-92828c58611d": {
           "title": "Сильнейшая система судьбы",
@@ -829,16 +829,6 @@
           "tier_level": 1,
           "updated_at": "02/11/2026"
         },
-        "b5b822c4-ca0d-4603-88c3-4b9c9da792de": {
-          "title": "Супер бог зоомагазина",
-          "metric_tag": "super_bog_zoomagazina",
-          "month": "2026_12",
-          "votes": 0,
-          "monthly_searches": 0,
-          "rank": 0,
-          "tier_level": 1,
-          "updated_at": "20/11/2026"
-        },
         "a8029d3b-ffa8-4a74-a76c-ba4401a732c8": {
           "title": "Реинкарнация стримера",
           "metric_tag": "reinkarnaciya_strimera",
@@ -848,6 +838,16 @@
           "rank": 0,
           "tier_level": 1,
           "updated_at": "24/07/2026"
+        },
+        "b5b822c4-ca0d-4603-88c3-4b9c9da792de": {
+          "title": "Супер бог зоомагазина",
+          "metric_tag": "super_bog_zoomagazina",
+          "month": "2026_12",
+          "votes": 0,
+          "monthly_searches": 0,
+          "rank": 0,
+          "tier_level": 1,
+          "updated_at": "20/11/2026"
         },
         "6a7a4071-f118-4a7e-b7a7-9c36b2d2e841": {
           "title": "Псих убийца свиней",
