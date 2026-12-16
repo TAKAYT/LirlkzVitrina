@@ -114,9 +114,9 @@
   ],
   "ambient_state": {
     "season": "winter",
-    "is_night": false,
+    "is_night": true,
     "weather": "clear",
     "weather_code": 0,
-    "updated_at": "2026-12-16T12:01:07+03:00"
+    "updated_at": "2026-12-16T23:31:01+03:00"
   }
 }
