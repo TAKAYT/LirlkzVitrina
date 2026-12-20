@@ -26,6 +26,14 @@
   ],
   "tg_news": [
     {
+      "id": "860",
+      "date": "20.12.2026",
+      "short_text": "Channel photo updated",
+      "full_text": "Channel photo updated",
+      "image": "",
+      "link": "https://t.me/LirlkzManga/860"
+    },
+    {
       "id": "858",
       "date": "16.12.2026",
       "short_text": "Честно говоря страшно но смог проехать круг на нём",
@@ -85,6 +93,6 @@
     "is_night": false,
     "weather": "clear",
     "weather_code": 0,
-    "updated_at": "2026-12-20T12:48:56+03:00"
+    "updated_at": "2026-12-20T19:27:17+03:00"
   }
 }
