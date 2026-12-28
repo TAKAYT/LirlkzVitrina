@@ -1,6 +1,6 @@
 {
   "month": "2026_12",
-  "updated_at": "2026-12-28T03:42:02Z",
+  "updated_at": "2026-12-28T12:37:55Z",
   "namespace": "lirlkz_vitrina_2026_12",
   "total_votes_cast": 0,
   "total_monthly_searches": 0,
@@ -254,16 +254,6 @@
       "rank": 0,
       "tier_level": 1,
       "updated_at": "20/11/2026"
-    },
-    "6a7a4071-f118-4a7e-b7a7-9c36b2d2e841": {
-      "title": "Псих убийца свиней",
-      "metric_tag": "psih_ubijca_svinej",
-      "month": "2026_12",
-      "votes": 0,
-      "monthly_searches": 0,
-      "rank": 0,
-      "tier_level": 1,
-      "updated_at": "28/08/2026"
     },
     "a75988d8-b6aa-492c-8731-c72fdb8548a8": {
       "title": "Сумеречная зона",
@@ -595,7 +585,7 @@
       }
     },
     "2026_12": {
-      "updated_at": "2026-12-28T03:42:02Z",
+      "updated_at": "2026-12-28T12:37:55Z",
       "total_votes_cast": 0,
       "total_monthly_searches": 0,
       "items": {
@@ -848,16 +838,6 @@
           "rank": 0,
           "tier_level": 1,
           "updated_at": "20/11/2026"
-        },
-        "6a7a4071-f118-4a7e-b7a7-9c36b2d2e841": {
-          "title": "Псих убийца свиней",
-          "metric_tag": "psih_ubijca_svinej",
-          "month": "2026_12",
-          "votes": 0,
-          "monthly_searches": 0,
-          "rank": 0,
-          "tier_level": 1,
-          "updated_at": "28/08/2026"
         },
         "a75988d8-b6aa-492c-8731-c72fdb8548a8": {
           "title": "Сумеречная зона",
