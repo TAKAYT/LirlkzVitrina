@@ -1,11 +1,11 @@
 {
   "avatar": "media_cache/avatar.png",
   "subscribers": 65,
-  "posts": 39,
-  "total_free_chapters": 244,
-  "total_paid_chapters": 108,
-  "total_voiced_chapters": 352,
-  "total_internet_chapters": 352,
+  "posts": 40,
+  "total_free_chapters": 264,
+  "total_paid_chapters": 123,
+  "total_voiced_chapters": 387,
+  "total_internet_chapters": 387,
   "tiers": [
     {
       "id": "4210412",
@@ -25,6 +25,14 @@
     }
   ],
   "tg_news": [
+    {
+      "id": "870",
+      "date": "29.12.2026",
+      "short_text": "По совету таки мы немного изменили дизайн превью",
+      "full_text": "По совету таки мы немного изменили дизайн превью",
+      "image": "media_cache/tg_870.jpg",
+      "link": "https://t.me/LirlkzManga/870"
+    },
     {
       "id": "867",
       "date": "25.12.2026",
@@ -90,9 +98,9 @@
   ],
   "ambient_state": {
     "season": "winter",
-    "is_night": true,
+    "is_night": false,
     "weather": "clear",
     "weather_code": 0,
-    "updated_at": "2026-12-29T03:20:47+03:00"
+    "updated_at": "2026-12-29T14:49:13+03:00"
   }
 }
