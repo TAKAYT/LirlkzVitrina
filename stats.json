@@ -26,22 +26,6 @@
   ],
   "tg_news": [
     {
-      "id": "882",
-      "date": "30.12.2026",
-      "short_text": "Пытаюсь сделать новогоднее обновление сайта для вас",
-      "full_text": "Пытаюсь сделать новогоднее обновление сайта для вас",
-      "image": "media_cache/tg_882.jpg",
-      "link": "https://t.me/LirlkzManga/882"
-    },
-    {
-      "id": "881",
-      "date": "29.12.2026",
-      "short_text": "https://t.me/addstickers/NaborLirtkz",
-      "full_text": "https://t.me/addstickers/NaborLirtkz",
-      "image": "",
-      "link": "https://t.me/LirlkzManga/881"
-    },
-    {
       "id": "880",
       "date": "29.12.2026",
       "short_text": "https://t.me/addstickers/NaborLirtkz",
@@ -130,9 +114,9 @@
   ],
   "ambient_state": {
     "season": "winter",
-    "is_night": false,
+    "is_night": true,
     "weather": "clear",
     "weather_code": 0,
-    "updated_at": "2026-12-30T14:25:25+03:00"
+    "updated_at": "2026-12-30T21:50:04+03:00"
   }
 }
