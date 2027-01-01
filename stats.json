@@ -30,7 +30,24 @@
       "description": "Хочу набрать 100 платных подписок к 2028 году"
     }
   ],
-  "tg_news": [],
+  "tg_news": [
+    {
+      "id": "2",
+      "date": "01.01.2027",
+      "short_text": "Channel photo updated",
+      "full_text": "Channel photo updated",
+      "image": "",
+      "link": "https://t.me/LirlkzManga/2"
+    },
+    {
+      "id": "1",
+      "date": "01.01.2027",
+      "short_text": "Channel created",
+      "full_text": "Channel created",
+      "image": "",
+      "link": "https://t.me/LirlkzManga/1"
+    }
+  ],
   "yt_videos": [
     {
       "id": "T7pVTqbjZ8w",
@@ -71,9 +88,9 @@
   ],
   "ambient_state": {
     "season": "winter",
-    "is_night": true,
+    "is_night": false,
     "weather": "clear",
     "weather_code": 0,
-    "updated_at": "2027-01-01T04:00:41+03:00"
+    "updated_at": "2027-01-01T14:57:03+03:00"
   }
 }
