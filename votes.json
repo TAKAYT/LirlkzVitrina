@@ -1,6 +1,6 @@
 {
   "month": "2027_01",
-  "updated_at": "2027-01-01T11:57:07Z",
+  "updated_at": "2027-01-01T19:15:05Z",
   "namespace": "lirlkz_vitrina_2027_01",
   "total_votes_cast": 0,
   "total_monthly_searches": 0,
@@ -175,16 +175,6 @@
       "tier_level": 1,
       "updated_at": "10/11/2026"
     },
-    "2f233805-57c2-4b44-a335-42f989b896ef": {
-      "title": "Эволюция в бога: пожирая души",
-      "metric_tag": "evolyuciya_v_boga_pozhiraya_dushi",
-      "month": "2027_01",
-      "votes": 0,
-      "monthly_searches": 0,
-      "rank": 0,
-      "tier_level": 1,
-      "updated_at": "04/08/2026"
-    },
     "1b384a69-85fa-4c6c-bead-85eeb0f2a9ce": {
       "title": "Взгляд на мир боевых искусств",
       "metric_tag": "vzglyad_na_mir_boevyh_iskusstv",
@@ -194,6 +184,16 @@
       "rank": 0,
       "tier_level": 1,
       "updated_at": "23/11/2026"
+    },
+    "2f233805-57c2-4b44-a335-42f989b896ef": {
+      "title": "Эволюция в бога: пожирая души",
+      "metric_tag": "evolyuciya_v_boga_pozhiraya_dushi",
+      "month": "2027_01",
+      "votes": 0,
+      "monthly_searches": 0,
+      "rank": 0,
+      "tier_level": 1,
+      "updated_at": "04/08/2026"
     },
     "2be10f9f-3471-47d2-8c5f-c7200e6aa852": {
       "title": "Вор читер в мире судного дня",
@@ -892,7 +892,7 @@
       }
     },
     "2027_01": {
-      "updated_at": "2027-01-01T11:57:07Z",
+      "updated_at": "2027-01-01T19:15:05Z",
       "total_votes_cast": 0,
       "total_monthly_searches": 0,
       "items": {
@@ -1066,16 +1066,6 @@
           "tier_level": 1,
           "updated_at": "10/11/2026"
         },
-        "2f233805-57c2-4b44-a335-42f989b896ef": {
-          "title": "Эволюция в бога: пожирая души",
-          "metric_tag": "evolyuciya_v_boga_pozhiraya_dushi",
-          "month": "2027_01",
-          "votes": 0,
-          "monthly_searches": 0,
-          "rank": 0,
-          "tier_level": 1,
-          "updated_at": "04/08/2026"
-        },
         "1b384a69-85fa-4c6c-bead-85eeb0f2a9ce": {
           "title": "Взгляд на мир боевых искусств",
           "metric_tag": "vzglyad_na_mir_boevyh_iskusstv",
@@ -1085,6 +1075,16 @@
           "rank": 0,
           "tier_level": 1,
           "updated_at": "23/11/2026"
+        },
+        "2f233805-57c2-4b44-a335-42f989b896ef": {
+          "title": "Эволюция в бога: пожирая души",
+          "metric_tag": "evolyuciya_v_boga_pozhiraya_dushi",
+          "month": "2027_01",
+          "votes": 0,
+          "monthly_searches": 0,
+          "rank": 0,
+          "tier_level": 1,
+          "updated_at": "04/08/2026"
         },
         "2be10f9f-3471-47d2-8c5f-c7200e6aa852": {
           "title": "Вор читер в мире судного дня",

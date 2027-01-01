@@ -1,9 +1,9 @@
 {
   "avatar": "media_cache/avatar.png",
   "subscribers": 65,
-  "posts": 43,
-  "total_free_chapters": 254,
-  "total_paid_chapters": 148,
+  "posts": 42,
+  "total_free_chapters": 249,
+  "total_paid_chapters": 153,
   "total_voiced_chapters": 402,
   "total_internet_chapters": 402,
   "tiers": [
@@ -88,9 +88,9 @@
   ],
   "ambient_state": {
     "season": "winter",
-    "is_night": false,
+    "is_night": true,
     "weather": "clear",
     "weather_code": 0,
-    "updated_at": "2027-01-01T14:57:03+03:00"
+    "updated_at": "2027-01-01T22:15:01+03:00"
   }
 }

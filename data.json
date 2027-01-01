@@ -332,7 +332,7 @@
         "tier_level": 1,
         "ts": 1795523205,
         "date": "24.11.2026",
-        "image": "https://images.boosty.to/image/52a306a4-9ee5-47e8-81cc-d844353ee458",
+        "image": "https://images.boosty.to/image/5207f4b1-0d68-4e44-a0e9-9ded8db0fac8",
         "link": "https://boosty.to/wynin/posts/f8a5bec8-254a-447b-8166-9d2bf1590dfb?utm_campaign=vseobschij_otbor_mechnik_v_samom_dele_slabejshij"
       }
     ],
@@ -543,7 +543,7 @@
         "tier_level": 1,
         "ts": 1784708312,
         "date": "22.07.2026",
-        "image": "https://images.boosty.to/image/b1c5181a-7ffd-4144-a123-6c6b6fceaa16",
+        "image": "https://images.boosty.to/image/3547f715-0fce-4555-b11a-aa949b498db4",
         "link": "https://boosty.to/wynin/posts/a2943e27-206e-4202-991d-263c6c5ace92?utm_campaign=evolyuciya_nekromanta_moj_avatar_skelet"
       },
       {
@@ -1230,6 +1230,76 @@
     "monthly_searches": 0
   },
   {
+    "id": "1b384a69-85fa-4c6c-bead-85eeb0f2a9ce",
+    "metric_tag": "vzglyad_na_mir_boevyh_iskusstv",
+    "utm_campaign": "vzglyad_na_mir_boevyh_iskusstv",
+    "vote_key": "v_1b384a6985fa4c6cbead85eeb0f2a9ce",
+    "title": "Взгляд на мир боевых искусств",
+    "image": "media_cache/covers/vzglyad_na_mir_boevyh_iskusstv_1b384a69-85fa-4c6c-bead-.jpg",
+    "remote_image": "https://images.boosty.to/image/fba0b74c-c6e9-4585-8e9f-3c90e232018f",
+    "content_type": "manhwa",
+    "is_frozen": false,
+    "is_romance": false,
+    "is_completed": false,
+    "hidden_tags": [],
+    "chapters": 16,
+    "internet_chapters": 16,
+    "free_chapters": 1,
+    "paid_chapters": 15,
+    "posts_count": 1,
+    "free_posts_count": 1,
+    "paid_posts_count": 0,
+    "latest_range": "1-16 гл.",
+    "week_range": "1-16 гл.",
+    "week_posts_count": 0,
+    "week_post_image": "media_cache/covers/vzglyad_na_mir_boevyh_iskusstv_1b384a69-85fa-4c6c-bead-.jpg",
+    "week_post_link": "https://boosty.to/wynin/posts/5150e1d1-0422-4bb2-9fac-2babb4befaed?utm_campaign=vzglyad_na_mir_boevyh_iskusstv",
+    "has_free": true,
+    "free_text": "1 гл. бесплатно",
+    "free_posts": [
+      {
+        "post_id": "5150e1d1-0422-4bb2-9fac-2babb4befaed",
+        "title": "Взгляд на мир боевых искусств 0-16",
+        "range": "Взгляд на мир боевых искусств 0-16",
+        "date": "23.11.2026",
+        "link": "https://boosty.to/wynin/posts/5150e1d1-0422-4bb2-9fac-2babb4befaed?utm_campaign=vzglyad_na_mir_boevyh_iskusstv"
+      }
+    ],
+    "all_posts": [
+      {
+        "post_id": "5150e1d1-0422-4bb2-9fac-2babb4befaed",
+        "title": "Взгляд на мир боевых искусств 0-16",
+        "range": "Взгляд на мир боевых искусств 0-16",
+        "start_ch": 0,
+        "end_ch": 0,
+        "is_free": true,
+        "tier_level": 1,
+        "ts": 1795442714,
+        "date": "23.11.2026",
+        "image": "https://images.boosty.to/image/5d92af0f-c61d-45a7-90df-a9d632766ce0",
+        "link": "https://boosty.to/wynin/posts/5150e1d1-0422-4bb2-9fac-2babb4befaed?utm_campaign=vzglyad_na_mir_boevyh_iskusstv"
+      }
+    ],
+    "genres": [
+      "культивация"
+    ],
+    "last_update": "23/11/2026",
+    "timestamp": 1795442714,
+    "created_ts": 1795334825,
+    "is_1_to_n": true,
+    "tier": "Любитель озвучки ❤️‍🔥 • 100 ₽",
+    "tier_level": 1,
+    "price": 100,
+    "latest_post_id": "5150e1d1-0422-4bb2-9fac-2babb4befaed",
+    "latest_post_link": "https://boosty.to/wynin/posts/5150e1d1-0422-4bb2-9fac-2babb4befaed?utm_campaign=vzglyad_na_mir_boevyh_iskusstv",
+    "free_post_id": "5150e1d1-0422-4bb2-9fac-2babb4befaed",
+    "free_post_link": "https://boosty.to/wynin/posts/5150e1d1-0422-4bb2-9fac-2babb4befaed?utm_campaign=vzglyad_na_mir_boevyh_iskusstv",
+    "sub_link": "https://boosty.to/wynin/purchase/4210412?ssource=DIRECT&share=subscription_link&utm_campaign=vzglyad_na_mir_boevyh_iskusstv",
+    "link": "https://boosty.to/wynin/bundle/1b384a69-85fa-4c6c-bead-85eeb0f2a9ce?isFromShowcasePreview=true&view=feed&utm_campaign=vzglyad_na_mir_boevyh_iskusstv",
+    "votes": 0,
+    "monthly_searches": 0
+  },
+  {
     "id": "2f233805-57c2-4b44-a335-42f989b896ef",
     "metric_tag": "evolyuciya_v_boga_pozhiraya_dushi",
     "utm_campaign": "evolyuciya_v_boga_pozhiraya_dushi",
@@ -1313,76 +1383,6 @@
     "monthly_searches": 0
   },
   {
-    "id": "1b384a69-85fa-4c6c-bead-85eeb0f2a9ce",
-    "metric_tag": "vzglyad_na_mir_boevyh_iskusstv",
-    "utm_campaign": "vzglyad_na_mir_boevyh_iskusstv",
-    "vote_key": "v_1b384a6985fa4c6cbead85eeb0f2a9ce",
-    "title": "Взгляд на мир боевых искусств",
-    "image": "media_cache/covers/vzglyad_na_mir_boevyh_iskusstv_1b384a69-85fa-4c6c-bead-.jpg",
-    "remote_image": "https://images.boosty.to/image/fba0b74c-c6e9-4585-8e9f-3c90e232018f",
-    "content_type": "manhwa",
-    "is_frozen": false,
-    "is_romance": false,
-    "is_completed": false,
-    "hidden_tags": [],
-    "chapters": 16,
-    "internet_chapters": 16,
-    "free_chapters": 1,
-    "paid_chapters": 15,
-    "posts_count": 1,
-    "free_posts_count": 1,
-    "paid_posts_count": 0,
-    "latest_range": "1-16 гл.",
-    "week_range": "1-16 гл.",
-    "week_posts_count": 0,
-    "week_post_image": "media_cache/covers/vzglyad_na_mir_boevyh_iskusstv_1b384a69-85fa-4c6c-bead-.jpg",
-    "week_post_link": "https://boosty.to/wynin/posts/5150e1d1-0422-4bb2-9fac-2babb4befaed?utm_campaign=vzglyad_na_mir_boevyh_iskusstv",
-    "has_free": true,
-    "free_text": "1 гл. бесплатно",
-    "free_posts": [
-      {
-        "post_id": "5150e1d1-0422-4bb2-9fac-2babb4befaed",
-        "title": "Взгляд на мир боевых искусств 0-16",
-        "range": "Взгляд на мир боевых искусств 0-16",
-        "date": "23.11.2026",
-        "link": "https://boosty.to/wynin/posts/5150e1d1-0422-4bb2-9fac-2babb4befaed?utm_campaign=vzglyad_na_mir_boevyh_iskusstv"
-      }
-    ],
-    "all_posts": [
-      {
-        "post_id": "5150e1d1-0422-4bb2-9fac-2babb4befaed",
-        "title": "Взгляд на мир боевых искусств 0-16",
-        "range": "Взгляд на мир боевых искусств 0-16",
-        "start_ch": 0,
-        "end_ch": 0,
-        "is_free": true,
-        "tier_level": 1,
-        "ts": 1795442714,
-        "date": "23.11.2026",
-        "image": "https://images.boosty.to/image/cf72b1ff-9855-463a-aeb1-e1119c5f419e",
-        "link": "https://boosty.to/wynin/posts/5150e1d1-0422-4bb2-9fac-2babb4befaed?utm_campaign=vzglyad_na_mir_boevyh_iskusstv"
-      }
-    ],
-    "genres": [
-      "культивация"
-    ],
-    "last_update": "23/11/2026",
-    "timestamp": 1795442714,
-    "created_ts": 1795334825,
-    "is_1_to_n": true,
-    "tier": "Любитель озвучки ❤️‍🔥 • 100 ₽",
-    "tier_level": 1,
-    "price": 100,
-    "latest_post_id": "5150e1d1-0422-4bb2-9fac-2babb4befaed",
-    "latest_post_link": "https://boosty.to/wynin/posts/5150e1d1-0422-4bb2-9fac-2babb4befaed?utm_campaign=vzglyad_na_mir_boevyh_iskusstv",
-    "free_post_id": "5150e1d1-0422-4bb2-9fac-2babb4befaed",
-    "free_post_link": "https://boosty.to/wynin/posts/5150e1d1-0422-4bb2-9fac-2babb4befaed?utm_campaign=vzglyad_na_mir_boevyh_iskusstv",
-    "sub_link": "https://boosty.to/wynin/purchase/4210412?ssource=DIRECT&share=subscription_link&utm_campaign=vzglyad_na_mir_boevyh_iskusstv",
-    "link": "https://boosty.to/wynin/bundle/1b384a69-85fa-4c6c-bead-85eeb0f2a9ce?isFromShowcasePreview=true&view=feed&utm_campaign=vzglyad_na_mir_boevyh_iskusstv",
-    "votes": 0,
-    "monthly_searches": 0
-  },
-  {
     "id": "2be10f9f-3471-47d2-8c5f-c7200e6aa852",
     "metric_tag": "vor_chiter_v_mire_sudnogo_dnya",
     "utm_campaign": "vor_chiter_v_mire_sudnogo_dnya",
@@ -1397,10 +1397,10 @@
     "hidden_tags": [],
     "chapters": 65,
     "internet_chapters": 65,
-    "free_chapters": 15,
-    "paid_chapters": 50,
-    "posts_count": 7,
-    "free_posts_count": 2,
+    "free_chapters": 10,
+    "paid_chapters": 55,
+    "posts_count": 6,
+    "free_posts_count": 1,
     "paid_posts_count": 5,
     "latest_range": "51-60 гл.",
     "week_range": "51-60 гл.",
@@ -1408,7 +1408,7 @@
     "week_post_image": "media_cache/covers/vor_chiter_v_mire_sudnogo_dnya_2be10f9f-3471-47d2-8c5f-.jpg",
     "week_post_link": "https://boosty.to/wynin/posts/52aa1147-3a69-49ce-a233-01558ff4ae1b?utm_campaign=vor_chiter_v_mire_sudnogo_dnya",
     "has_free": true,
-    "free_text": "1-65 гл. бесплатно",
+    "free_text": "1-10 гл. бесплатно",
     "free_posts": [
       {
         "post_id": "cc394808-a9cf-48d2-a267-cdbe92b313ab",
@@ -1416,13 +1416,6 @@
         "range": "1-10 гл.",
         "date": "16.07.2026",
         "link": "https://boosty.to/wynin/posts/cc394808-a9cf-48d2-a267-cdbe92b313ab?utm_campaign=vor_chiter_v_mire_sudnogo_dnya"
-      },
-      {
-        "post_id": "dd884aec-9914-47ec-84fc-6ce037373bd7",
-        "title": "Вор читер в мире судного дня 61-65",
-        "range": "61-65 гл.",
-        "date": "31.03.2026",
-        "link": "https://boosty.to/wynin/posts/dd884aec-9914-47ec-84fc-6ce037373bd7?utm_campaign=vor_chiter_v_mire_sudnogo_dnya"
       }
     ],
     "all_posts": [
@@ -1436,7 +1429,7 @@
         "tier_level": 1,
         "ts": 1784211498,
         "date": "16.07.2026",
-        "image": "https://images.boosty.to/image/537209a7-8570-441c-aa44-afd220192f6d",
+        "image": "https://images.boosty.to/image/5e44a850-6877-42a0-9275-77cfdf2b00c6",
         "link": "https://boosty.to/wynin/posts/cc394808-a9cf-48d2-a267-cdbe92b313ab?utm_campaign=vor_chiter_v_mire_sudnogo_dnya"
       },
       {
@@ -1503,19 +1496,6 @@
         "date": "18.07.2026",
         "image": "https://images.boosty.to/image/65af2de5-519c-4933-a960-c4f9ec87b931",
         "link": "https://boosty.to/wynin/posts/52aa1147-3a69-49ce-a233-01558ff4ae1b?utm_campaign=vor_chiter_v_mire_sudnogo_dnya"
-      },
-      {
-        "post_id": "dd884aec-9914-47ec-84fc-6ce037373bd7",
-        "title": "Вор читер в мире судного дня 61-65",
-        "range": "61-65 гл.",
-        "start_ch": 61,
-        "end_ch": 65,
-        "is_free": true,
-        "tier_level": 1,
-        "ts": 1774997055,
-        "date": "31.03.2026",
-        "image": "https://images.boosty.to/image/d6916eea-134b-4a27-9d62-7e383068a41d",
-        "link": "https://boosty.to/wynin/posts/dd884aec-9914-47ec-84fc-6ce037373bd7?utm_campaign=vor_chiter_v_mire_sudnogo_dnya"
       }
     ],
     "genres": [
@@ -1584,7 +1564,7 @@
         "tier_level": 1,
         "ts": 1784451702,
         "date": "19.07.2026",
-        "image": "https://images.boosty.to/image/9b4d24f5-2aac-4b60-9d5e-9094a3d72fb4",
+        "image": "https://images.boosty.to/image/d7d88c1b-61db-4ad6-ba9a-2d47390445d4",
         "link": "https://boosty.to/wynin/posts/d5e792fc-b19b-4b74-bff5-d000d18a7ba7?utm_campaign=podnyatie_urovnya_v_odinochku"
       },
       {
@@ -1667,7 +1647,7 @@
         "tier_level": 1,
         "ts": 1794943165,
         "date": "17.11.2026",
-        "image": "https://images.boosty.to/image/ea9b5418-2393-43e1-a895-32f27b23d652",
+        "image": "https://images.boosty.to/image/3f0115b0-ec7e-4903-a4fe-7a6c8cf2ea55",
         "link": "https://boosty.to/wynin/posts/11b515fc-7568-499c-92c5-df8c48c96d73?utm_campaign=ya_regressiroval_v_99_j_raz"
       }
     ],
