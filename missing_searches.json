@@ -1,13 +1,17 @@
 {
   "description": "Журнал поисковых запросов тайтлов, которых ещё нет в каталоге Boosty",
-  "updated_at": "2026-12-31T19:11:30Z",
-  "current_month": "2026_12",
+  "updated_at": "2027-01-01T01:00:47Z",
+  "current_month": "2027_01",
   "months": {
     "2026_11": {
       "total_missing_queries": 0,
       "queries": {}
     },
     "2026_12": {
+      "total_missing_queries": 0,
+      "queries": {}
+    },
+    "2027_01": {
       "total_missing_queries": 0,
       "queries": {}
     }
