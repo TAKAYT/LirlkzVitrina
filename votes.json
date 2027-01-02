@@ -1,6 +1,6 @@
 {
   "month": "2027_01",
-  "updated_at": "2027-01-02T00:58:38Z",
+  "updated_at": "2027-01-02T10:57:46Z",
   "namespace": "lirlkz_vitrina_2027_01",
   "total_votes_cast": 0,
   "total_monthly_searches": 0,
@@ -105,16 +105,6 @@
       "tier_level": 1,
       "updated_at": "19/10/2026"
     },
-    "c75e5ef8-4fc1-4184-9bdb-7c11c5e96664": {
-      "title": "Я прокачиваюсь во сне, убивая зомби",
-      "metric_tag": "ya_prokachivayus_vo_sne_ubivaya_zombi",
-      "month": "2027_01",
-      "votes": 0,
-      "monthly_searches": 0,
-      "rank": 0,
-      "tier_level": 1,
-      "updated_at": "19/09/2026"
-    },
     "354aa374-2261-4ac9-b8ec-0947e585a9c4": {
       "title": "Все мои ученики непобедимые монстры",
       "metric_tag": "vse_moi_ucheniki_nepobedimye_monstry",
@@ -124,6 +114,16 @@
       "rank": 0,
       "tier_level": 1,
       "updated_at": "21/07/2026"
+    },
+    "c75e5ef8-4fc1-4184-9bdb-7c11c5e96664": {
+      "title": "Я прокачиваюсь во сне, убивая зомби",
+      "metric_tag": "ya_prokachivayus_vo_sne_ubivaya_zombi",
+      "month": "2027_01",
+      "votes": 0,
+      "monthly_searches": 0,
+      "rank": 0,
+      "tier_level": 1,
+      "updated_at": "19/09/2026"
     },
     "32f41f11-cddc-4c33-9b04-5bdab770094c": {
       "title": "Мой Джун Джун стал королём демонов",
@@ -892,7 +892,7 @@
       }
     },
     "2027_01": {
-      "updated_at": "2027-01-02T00:58:38Z",
+      "updated_at": "2027-01-02T10:57:46Z",
       "total_votes_cast": 0,
       "total_monthly_searches": 0,
       "items": {
@@ -996,16 +996,6 @@
           "tier_level": 1,
           "updated_at": "19/10/2026"
         },
-        "c75e5ef8-4fc1-4184-9bdb-7c11c5e96664": {
-          "title": "Я прокачиваюсь во сне, убивая зомби",
-          "metric_tag": "ya_prokachivayus_vo_sne_ubivaya_zombi",
-          "month": "2027_01",
-          "votes": 0,
-          "monthly_searches": 0,
-          "rank": 0,
-          "tier_level": 1,
-          "updated_at": "19/09/2026"
-        },
         "354aa374-2261-4ac9-b8ec-0947e585a9c4": {
           "title": "Все мои ученики непобедимые монстры",
           "metric_tag": "vse_moi_ucheniki_nepobedimye_monstry",
@@ -1015,6 +1005,16 @@
           "rank": 0,
           "tier_level": 1,
           "updated_at": "21/07/2026"
+        },
+        "c75e5ef8-4fc1-4184-9bdb-7c11c5e96664": {
+          "title": "Я прокачиваюсь во сне, убивая зомби",
+          "metric_tag": "ya_prokachivayus_vo_sne_ubivaya_zombi",
+          "month": "2027_01",
+          "votes": 0,
+          "monthly_searches": 0,
+          "rank": 0,
+          "tier_level": 1,
+          "updated_at": "19/09/2026"
         },
         "32f41f11-cddc-4c33-9b04-5bdab770094c": {
           "title": "Мой Джун Джун стал королём демонов",
